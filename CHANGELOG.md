@@ -4,6 +4,10 @@ All notable changes to this repository should be documented in this file.
 
 The format is based on Keep a Changelog principles and this repository currently uses a simple manual versioning approach.
 
+## [Unreleased]
+
+- Added an academic writing guide for paper talks and thesis defenses. Shortened both READMEs and illustrated the workflow with a slide from an OTPCL talk.
+
 ## [0.3.0]
 
 ### Added

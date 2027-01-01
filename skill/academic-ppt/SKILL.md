@@ -11,6 +11,10 @@ description: "Create, revise or review editable academic presentations from loca
 - **Thesis defense / 毕业答辩与项目汇报** — present the speaker's own research or project to a committee. Go to [Defense workflow](#defense-workflow). Use the defense planner, style recipes and CLI for this task.
 - Choose by the presentation's purpose. A PDF or a lab meeting can belong to either workflow. For mixed requests, distinguish prior work from the presenter's contributions. Keep targeted edits local and preserve the user's existing file and animation choices.
 
+## Academic writing for both workflows
+
+Read [学术表达与论证](references/academic-writing.md) when drafting or revising content. Remove generic AI phrasing and unsupported praise. Identify the research gap, explain how the intervention changes a decision, and connect each conclusion to a measured comparison. Preserve units, uncertainty and scope. Apply this editorial pass to the explanation, slides and notes, including drafts from the automated defense pipeline.
+
 ## 论文汇报ppt模板
 
 论文汇报采用下面的规则。答辩生成器的固定章节、默认 SVG 外框、原生卡片和页内出处规则仅用于答辩。可单独使用仓库内的材料提取、可编辑图形和渲染工具。不要让答辩规划器替代深度讲解、决定汇报顺序或擅自把论文作者的贡献写成汇报者的成果。

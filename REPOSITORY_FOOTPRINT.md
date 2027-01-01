@@ -4,7 +4,7 @@ This file explains which bundled assets are intentionally kept in the public rep
 
 ## Current Bundled Areas
 
-The paper presentation guides live in `skill/academic-ppt/references/paper/`. Their examples and dimensions work without external slide files. The repository excludes personal presentations, conversation exports and local template previews. The public example illustrates the defense generator.
+The paper presentation guides live in `skill/academic-ppt/references/paper/`. Their examples and dimensions work without external slide files. The repository excludes personal presentations, conversation exports and local template previews. The OTPCL example shows one slide from a paper talk. The TwiBot-20 example illustrates the defense generator.
 
 ## Intentionally Kept In The Repository
 

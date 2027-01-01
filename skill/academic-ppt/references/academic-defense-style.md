@@ -23,7 +23,7 @@ It should help the committee quickly judge:
 
 ## Language Rules
 
-- Use professional, restrained, conclusion-oriented language.
+- Apply the [academic writing guide](academic-writing.md) to claims in the draft, slide text and notes. Identify the contribution made by the student and the specific comparison that supports it.
 - Prefer phrases and short clauses over paragraphs.
 - Avoid promotional or exaggerated wording.
 - Keep terminology stable across slides.
