@@ -2,13 +2,21 @@
 
 [简体中文](README.zh-CN.md)
 
-Academic PPT is a Codex skill for paper presentations, lab meetings and thesis defenses. It turns research materials into an editable PowerPoint deck. For paper talks, it first writes an explanation, then plans the slides around the question, method and evidence. It replaces generic praise with concrete comparisons and states what the results support.
+Academic PPT turns papers and research materials into editable PowerPoint slides for lab meetings, classes and thesis defenses. For paper talks, it first writes an explanation, then builds the slides around the method, the evidence and the limits of the findings.
 
 ## How to use
 
-Follow the [setup guide](DEPLOYMENT.md) once. In Codex, provide the paper or research materials, the audience and the time limit. You can include a PowerPoint template.
+**First use only.** Send this request to Codex. Skip it if the skill is already installed.
 
-> Use $academic-ppt to prepare a 20-minute lab talk for colleagues who haven't read this paper. Write the explanation first. Use the original figures and key equations to explain the method, then show what the experiments establish and what remains uncertain.
+```text
+Please install this skill: https://github.com/SHALINS428/Academic-PPT-Skill/tree/main/skill/academic-ppt
+```
+
+**Create a talk.** Attach the paper or give Codex its local path. Mention your audience and time limit. Include a PowerPoint template if you have one.
+
+```text
+Use $academic-ppt to prepare a 20-minute lab talk for colleagues who haven't read this paper. Focus on the method, results and limitations.
+```
 
 ## Example
 
