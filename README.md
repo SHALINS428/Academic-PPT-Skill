@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-Academic PPT turns papers and research materials into editable PowerPoint slides for lab meetings, classes and thesis defenses. For paper talks, it first writes an explanation, then builds the slides around the method, the evidence and the limits of the findings.
+Academic PPT turns papers and research materials into editable PowerPoint slides for lab meetings and class presentations. It removes telltale signs of AI-generated writing and strengthens the logical flow of your presentation, making it especially useful for science and engineering.
 
 ## How to use
 
