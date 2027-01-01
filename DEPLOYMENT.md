@@ -1,14 +1,19 @@
 # Deployment Guide
 
-[Chinese Deployment Guide](DEPLOYMENT.zh-CN.md)
+[中文部署文档](DEPLOYMENT.zh-CN.md)
 
-This document is the deployment contract for both humans and agents.
+## Choose one installation
 
-Use it when the goal is to:
+Use the Codex plugin or install the `skill/academic-ppt` folder directly. For a Windows checkout, use the following command at the repository root to keep a single working copy. Only create a junction if the destination is unused. An existing junction to this checkout already uses the latest files.
 
-- install the repository on a new machine
-- verify whether the machine is ready
-- run the pipeline in minimal or full-validation mode
+```powershell
+$homeDir = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
+$skills = Join-Path $homeDir 'skills'
+New-Item -ItemType Directory -Force -Path $skills | Out-Null
+New-Item -ItemType Junction -Path (Join-Path $skills 'academic-ppt') -Target (Resolve-Path 'skill/academic-ppt').Path
+```
+
+Start a new session and invoke `$academic-ppt`. For paper talks Codex reads the explanation and design guides. The optional structural checker uses only Python's standard library. From the repository root run `python skill/academic-ppt/scripts/check_pptx.py "talk.pptx"`. Exit codes 0, 1 and 2 mean no flags, review needed and input error. The defense generator and full rendering tools have the separate requirements below.
 
 ## Deployment Modes
 

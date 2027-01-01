@@ -4,6 +4,18 @@ All notable changes to this repository should be documented in this file.
 
 The format is based on Keep a Changelog principles and this repository currently uses a simple manual versioning approach.
 
+## [0.3.0]
+
+### Added
+
+- A paper presentation workflow that starts with a reusable written explanation and derives the narrative, evidence and click order from it.
+- Six paper presentation guides, including template fallback layouts and a read-only PPTX checker.
+
+### Changed
+
+- One skill selects between paper talks and thesis defenses. The existing defense CLI retains its input and output contract.
+- Setup guides describe a single linked installation. Historical slide decks and personal screenshots are unnecessary.
+
 ## [0.1.0] - 2026-05-13
 
 ### Added

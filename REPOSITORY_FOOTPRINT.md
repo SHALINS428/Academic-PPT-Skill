@@ -4,13 +4,7 @@ This file explains which bundled assets are intentionally kept in the public rep
 
 ## Current Bundled Areas
 
-Approximate source footprint:
-
-- `skill/academic-ppt/assets`: about 627 KB
-- `skill/academic-ppt/scripts`: about 323 KB
-- `skill/academic-ppt/references`: about 41 KB
-
-These are modest sizes for a self-contained skill repository, so the current approach favors offline reproducibility over aggressive fragmentation.
+The paper presentation guides live in `skill/academic-ppt/references/paper/`. Their examples and dimensions work without external slide files. The repository excludes personal presentations, conversation exports and local template previews. The public example illustrates the defense generator.
 
 ## Intentionally Kept In The Repository
 

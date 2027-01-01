@@ -1,7 +1,7 @@
 {
   "name": "academic-ppt",
-  "version": "0.2.0",
-  "description": "Build editable thesis defense and academic research presentations from local materials.",
+  "version": "0.3.0",
+  "description": "Prepare paper explanations, research talks and editable thesis defense slides.",
   "author": {
     "name": "shalins",
     "url": "https://github.com/SHALINS428"
@@ -19,8 +19,8 @@
   "skills": "./skill/",
   "interface": {
     "displayName": "Academic PPT",
-    "shortDescription": "Turn thesis materials into editable defense decks.",
-    "longDescription": "Academic PPT converts local thesis and research materials into concise, editable PowerPoint decks with source-aware planning, JavaScript authoring, and built-in validation.",
+    "shortDescription": "Plan paper talks and create editable thesis defense decks.",
+    "longDescription": "Academic PPT builds paper talks from a written explanation, evidence and a slide plan. Its defense workflow uses JavaScript to produce reproducible decks with rendering and font checks.",
     "developerName": "shalins",
     "category": "Productivity",
     "capabilities": [
@@ -33,7 +33,7 @@
     "termsOfServiceURL": "https://github.com/SHALINS428/Academic-PPT-Skill/blob/main/LICENSE",
     "defaultPrompt": [
       "Build a thesis defense deck from these local materials.",
-      "Turn this paper and screenshots into an editable academic PPT.",
+      "Read this paper, write an explanation, then plan and build an editable presentation for a lab meeting.",
       "Generate a concise research presentation with source traceability."
     ],
     "brandColor": "#163A5F"

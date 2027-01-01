@@ -1,5 +1,6 @@
 interface:
   display_name: "Academic PPT"
-  short_description: "Create thesis defense and academic report decks from local files"
-  default_prompt: "Use $academic-ppt to turn these local thesis materials into a rigorous, concise, editable defense PPT that emphasizes the student's own work, innovation points, explained figures, and a clear problem-method-result-conclusion narrative."
-
+  short_description: "Plan paper talks and build editable thesis defense slides"
+  default_prompt: "Use $academic-ppt to prepare an editable academic presentation from my materials, choosing the paper talk or thesis defense workflow for my audience."
+policy:
+  allow_implicit_invocation: true

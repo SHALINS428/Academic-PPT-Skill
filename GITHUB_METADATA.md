@@ -8,7 +8,7 @@ Academic-PPT-Skill
 
 ## Short Description
 
-Open-source skill for turning thesis materials into rigorous, editable academic defense PPTs with planning, validation, and source-aware slide generation.
+Codex skill for paper talks and thesis defense slides with explanation-first planning, editable PowerPoint output and structural checks.
 
 ## Suggested Topics
 

@@ -2,13 +2,18 @@
 
 [English Deployment Guide](DEPLOYMENT.md)
 
-这份文档同时面向人工使用者和 Codex agent，说明插件如何部署、检查和运行。
+## 选择一种安装方式
 
-适用目标：
+使用 Codex 插件或直接安装 `skill/academic-ppt` 即可。Windows 用户可在仓库根目录执行以下命令，通过目录联接共用仓库里的文件。仅在目标位置空闲时新建。已有联接指向该目录时无需重复安装。
 
-- 在新机器上安装这个插件仓库
-- 判断当前机器是否满足运行条件
-- 以最小运行或完整校验模式执行 pipeline
+```powershell
+$homeDir = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
+$skills = Join-Path $homeDir 'skills'
+New-Item -ItemType Directory -Force -Path $skills | Out-Null
+New-Item -ItemType Junction -Path (Join-Path $skills 'academic-ppt') -Target (Resolve-Path 'skill/academic-ppt').Path
+```
+
+新会话中用 `$academic-ppt` 调用。论文汇报由 Codex 根据讲解和设计规范完成。只读结构检查只需 Python 标准库，在仓库根目录运行 `python skill/academic-ppt/scripts/check_pptx.py "汇报.pptx"`。返回码 0 表示未发现提示项，1 表示有项目需复核，2 表示输入错误。下文的生成器、依赖及完整渲染流程适用于答辩命令。
 
 ## 部署模式
 

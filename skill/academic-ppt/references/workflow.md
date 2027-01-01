@@ -1,4 +1,6 @@
-# Workflow
+# Defense workflow
+
+Use these commands for thesis and project defenses. For paper talks, start with the [paper narrative guide](paper/story.md) and use the standalone utilities here only where needed.
 
 ## End-To-End Steps
 

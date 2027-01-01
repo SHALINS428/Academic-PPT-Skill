@@ -1,27 +1,25 @@
-# Academic PPT Plugin
+# Academic PPT
 
-[Chinese README](README.zh-CN.md)
+[中文说明](README.zh-CN.md)
 
-Academic PPT Plugin is an open-source Codex plugin for turning local thesis materials into rigorous, concise, editable academic defense presentations.
+One Codex skill for presenting a published paper or defending your own work. Invoke `$academic-ppt` with your materials, audience and time budget.
 
-It is designed for:
+## Present a paper
 
-- undergraduate thesis defense
-- graduate research presentation
-- project progress defense
-- academic report or lab presentation
+> Prepare a 20-minute lab talk for readers new to this paper. Write the explanation first, then build editable slides around the argument.
 
-## What It Produces
+1. Read the source and relevant feedback. Write or update a standalone Markdown explanation of the problem, mechanism, evidence and limits.
+2. [Choose a narrative](skill/academic-ppt/references/paper/story.md) from that explanation. Map each slide to a claim, its supporting figure or formula and the transition it enables. Keep extended derivations in the explanation or notes.
+3. Build the deck. Explicit requests take priority, followed by the paper presentation rules, compatible template elements and the [default layout](skill/academic-ppt/references/paper/layout.md). No previous presentation is required.
+4. Review the evidence, slide readability and click order. The [read-only checker](skill/academic-ppt/references/paper/review.md) flags common structural issues for review.
 
-The repository is built to generate:
+Codex follows the [skill instructions](skill/academic-ppt/SKILL.md) for this workflow. The guides for [methods](skill/academic-ppt/references/paper/method.md), [experiments and limitations](skill/academic-ppt/references/paper/evidence.md) and [animation and notes](skill/academic-ppt/references/paper/delivery.md) include Chinese examples. Ask for the presentation in your preferred language.
 
-- editable `.pptx`
-- rebuildable JavaScript authoring source
-- `deck_plan.md`
-- `deck_plan.json`
-- `source_manifest.json`
-- rendered slide previews
-- validation outputs for overflow, rendering, and font checks
+## Defend a thesis or present a project
+
+> Build an editable defense deck from my thesis and figures. Emphasize my contribution, its validation and its limits.
+
+The existing `run_pipeline.py` command handles defense decks. It produces an editable PPTX, rebuildable JavaScript, a slide plan and source manifest. Full validation adds rendered previews, overflow and font checks. The automatic setup and generator details below apply to this command.
 
 ## Supported Inputs
 
@@ -38,9 +36,9 @@ Inputs may be:
 - multiple files
 - a mixed folder of thesis materials
 
-## Core Characteristics
+## Defense generator features
 
-- content-aware planning instead of generic template filling
+- planning based on the source sections and figures
 - editable PowerPoint output generated from JavaScript
 - emphasis on the student's own work, method, evidence, and innovation points
 - preference for thesis-native figures and screenshots when available
@@ -99,7 +97,7 @@ academic-ppt-skills/
       `- scripts/
 ```
 
-## Example Output
+## Defense generator example
 
 The image below is a public example preview generated from a local research paper (`TwiBot-20.pdf`). The source paper itself is not redistributed in this repository.
 
